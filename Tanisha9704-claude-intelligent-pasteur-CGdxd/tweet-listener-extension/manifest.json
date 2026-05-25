@@ -19,7 +19,6 @@
   },
   "permissions": ["activeTab", "storage"],
   "host_permissions": [
-    "https://cdn.syndication.twimg.com/*",
-    "https://publish.twitter.com/*"
+    "https://cdn.syndication.twimg.com/*"
   ]
 }
